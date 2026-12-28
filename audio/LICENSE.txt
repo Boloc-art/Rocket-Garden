@@ -1,0 +1,5 @@
+Original procedural sound effects and music created for Rocket Garden.
+No third-party recordings or sound libraries used.
+Synthesis source: synthesize_audio.py (12 effects) and synthesize_music.py.
+Music since v0.7.1: original 16-bar cheerful C-major arrangement, 108 BPM,
+marimba-style melody, chords, bass and soft percussion; stereo PCM16 at 32000 Hz.

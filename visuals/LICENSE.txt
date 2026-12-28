@@ -1,0 +1,7 @@
+Original realtime game artwork created for Felix Boltze / Rocket Garden.
+The meshes, procedural material maps, cutout foliage and launcher thumbnails
+were created for this project. No third-party model or texture packs are used.
+Material generation source: synthesize_materials.py (Python, NumPy, Pillow).
+Launcher and creature geometry: realism.gd (Godot / GDScript).
+Thumbnail rendering: render_thumbnails.gd (Godot).
+Engine and font licenses remain in GODOT_LICENSE.txt and fonts/LICENSE.txt.

@@ -1,0 +1,46 @@
+Rocket Garden 0.7.1 – fröhliche Hintergrundmusik
+
+Neue eigene Komposition: C-Dur, 108 BPM, 16 Takte, Marimba-artige Melodie, kurze Akkorde, Bass und zurückhaltende Percussion.
+Quell-WAV: Stereo-PCM16, 32000 Hz, 1137778 Frames, 35,5555625 Sekunden.
+Pegel: Peak 0,76, RMS 0.11874, keine übersteuerten Samples.
+Schleifengrenze liegt unter dem 99,9%-Quantil der normalen Sampleunterschiede.
+
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS music playback: stereo 32000 Hz, 35.5555625 seconds, active after crossing loop boundary; position=0.01600000075996
+PASS independent music/effects switches, pause/resume and saved preferences
+
+Vergleich mit 0.7.0: Spiellogik bis auf Versionsanzeige bytegleich; alle zwölf Effektsounds bytegleich.
+Die unabhängigen Musik-/Effektschalter, Pause/Fortsetzen und gespeicherten Einstellungen wurden geprüft.
+Vollständiger 600-Wellen-Kampagnentest zuletzt in Version 0.7.0 bestanden; 0.7.1 verändert die Musik.
+MP3-Hörprobe: gleiche Komposition, zum Anhören außerhalb der App mit kurzem Ausblenden am Ende.
+Kein Hörtest auf einem physischen Android-Gerät durchgeführt.
+
+APK-Prüfung:
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Rocket Garden, O=FlyPix, C=DE
+Signer #1 certificate SHA-256 digest: db0ec02a08d4a5635a74cd366c22ba142a90d69800577aedf14980781a76060d
+Signer #1 certificate SHA-1 digest: 0b5b9b7f835f4b95ef353f13ab880bae170558de
+Signer #1 certificate MD5 digest: b06a2f2a96e97c2873c19ab74d10005c
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 9670e3c1a8ddcb5450e9774b00612dbf03c4f17d6dfd829ce141d5a64845951d
+Signer #1 public key SHA-1 digest: 4a074fddb1743ac15a9eda44a1fb8ccada5a2cee
+Signer #1 public key MD5 digest: 7a9be0969d6602068fa465387fb1d889
+
+package: name='de.flypix.rocketgarden' versionCode='11' versionName='0.7.1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+package: de.flypix.rocketgarden
+
+Update-Zertifikat stimmt mit Version 0.7.0 überein.
+16-KiB-ZIP-Ausrichtung geprüft.
+SHA256 APK: 32aecabd3ec857a73d007d4bb353992ade4e3af58bb596b169dcbc7fb72703f6
+
+Audioformat, Pegel, Schleifenübergang und tatsächliche Loop-Wiedergabe mit Godot geprüft. Grafik unverändert gegenüber 0.7.0.
+Kein Lauf auf physischem Android-Gerät oder Emulator geprüft.
